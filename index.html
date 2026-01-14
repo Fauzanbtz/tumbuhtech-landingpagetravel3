@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeBali | Eksplorasi Keajaiban Dewata</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">LuxeBali.</a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Beranda</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#destinations" class="nav__link">Destinasi</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#packages" class="nav__link">Paket</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">Tentang Kami</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#testimonials" class="nav__link">Testimoni</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                </div>
+            </div>
+
+            <div class="nav__btns">
+                <a href="#book" class="button button--small">Pesan Sekarang</a>
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- Home / Hero Section -->
+        <section class="home" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <span class="home__subtitle">Rasakan Kemewahan</span>
+                    <h1 class="home__title">
+                        Jelajahi Keajaiban <br>
+                        Pulau Dewata
+                    </h1>
+                    <p class="home__description">
+                        Rasakan pengalaman spiritual dan alam yang memukau di Bali. Kami menghadirkan perjalanan
+                        eksklusif ke surga tropis terbaik di dunia.
+                    </p>
+                    <div class="home__buttons">
+                        <a href="#destinations" class="button">Mulai Petualangan</a>
+                        <a href="#video" class="button button--ghost">
+                            <i class="fa-solid "></i> Selengkapnya
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Image Placeholder using Unsplash -->
+                <div class="home__img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=800&auto=format&fit=crop"
+                        alt="Bali Temple" class="home__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Partners / Logos -->
+        <section class="section partners container">
+            <div class="partners__container grid">
+                <div class="partners__logo">
+                    <i class="fa-brands fa-airbnb"></i>
+                    <span>Airbnb</span>
+                </div>
+                <div class="partners__logo">
+                    <i class="fa-brands fa-google"></i>
+                    <span>Google Travel</span>
+                </div>
+                <div class="partners__logo">
+                    <i class="fa-brands fa-expedia"></i>
+                    <span>Expedia</span>
+                </div>
+                <div class="partners__logo">
+                    <i class="fa-brands fa-tripadvisor"></i>
+                    <span>TripAdvisor</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Destinations -->
+        <section class="section container" id="destinations">
+            <div class="section__header">
+                <h2 class="section__title">Destinasi Populer</h2>
+                <p class="section__subtitle">Pilihan Favorit Pelanggan Kami</p>
+            </div>
+
+            <div class="destinations__container grid">
+                <!-- Card 1 -->
+                <article class="destination__card">
+                    <img src="https://images.unsplash.com/photo-1643346173514-74a489cedccf?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Ubud" class="destination__img">
+                    <div class="destination__data">
+                        <span class="destination__price">IDR 500k</span>
+                        <h3 class="destination__title">Ubud</h3>
+                        <p class="destination__desc">Pusat seni dan budaya dengan sawah terasering yang ikonik.</p>
+                        <a href="#" class="button button--flex button--small">
+                            Detail <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="destination__card">
+                    <img src="https://images.unsplash.com/photo-1532253240322-146d5987f692?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Nusa Penida" class="destination__img">
+                    <div class="destination__data">
+                        <span class="destination__price">IDR 750k</span>
+                        <h3 class="destination__title">Nusa Penida</h3>
+                        <p class="destination__desc">Tebing dramatis dan pantai Kelingking yang terkenal di dunia.</p>
+                        <a href="#" class="button button--flex button--small">
+                            Detail <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="destination__card">
+                    <img src="https://images.unsplash.com/photo-1571984405176-5958bd9ac31d?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Seminyak" class="destination__img">
+                    <div class="destination__data">
+                        <span class="destination__price">IDR 300k</span>
+                        <h3 class="destination__title">Seminyak</h3>
+                        <p class="destination__desc">Kawasan elit dengan beach club, butik, dan kehidupan malam.</p>
+                        <a href="#" class="button button--flex button--small">
+                            Detail <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="section about" id="about">
+            <div class="about__container container grid">
+                <div class="about__img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1604845180630-3c133a8c62b6?q=80&w=800&auto=format&fit=crop"
+                        alt="" class="about__img">
+                </div>
+
+                <div class="about__data">
+                    <h2 class="section__title about__title">Pengalaman Travel <br> Terbaik Untuk Anda</h2>
+                    <p class="about__description">
+                        Kami mengutamakan kenyamanan, keamanan, dan kepuasan Anda. Dengan tim profesional dan jaringan
+                        global, kami siap mewujudkan liburan impian Anda.
+                    </p>
+
+                    <div class="about__details grid">
+                        <div class="about__details-box">
+                            <i class="fa-solid fa-award about__details-icon"></i>
+                            <h3 class="about__details-title">Layanan Premium</h3>
+                            <p class="about__details-description">Pelayanan personal 24/7 untuk kebutuhan Anda.</p>
+                        </div>
+                        <div class="about__details-box">
+                            <i class="fa-solid fa-route about__details-icon"></i>
+                            <h3 class="about__details-title">Rute Eksklusif</h3>
+                            <p class="about__details-description">Akses ke air terjun tersembunyi dan pantai privat.</p>
+                        </div>
+                        <div class="about__details-box">
+                            <i class="fa-solid fa-user-shield about__details-icon"></i>
+                            <h3 class="about__details-title">Keamanan Terjamin</h3>
+                            <p class="about__details-description">Asuransi perjalanan lengkap dan protokol kesehatan.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video / Parallax CTA -->
+        <section class="section cta" id="video">
+            <div class="cta__bg">
+                <div class="cta__overlay"></div>
+                <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?q=80&w=1200&auto=format&fit=crop"
+                    class="cta__img" alt="Luxury Travel">
+            </div>
+            <div class="cta__container container">
+                <div class="cta__data">
+                    <h2 class="section__title cta__title">Wujudkan Liburan <br> Bali Impian Anda</h2>
+                    <p class="cta__description">
+                        Biarkan kami mengatur perjalanan spiritual dan relaksasi Anda di Pulau Dewata.
+                    </p>
+                    <a href="#packages" class="button button--white">Lihat Paket Exclusive</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats -->
+        <section class="section stats">
+            <div class="stats__container container grid">
+                <div class="stats__box">
+                    <h2 class="stats__number">10+</h2>
+                    <p class="stats__title">Tahun Pengalaman</p>
+                </div>
+                <div class="stats__box">
+                    <h2 class="stats__number">200+</h2>
+                    <p class="stats__title">Destinasi Dunia</p>
+                </div>
+                <div class="stats__box">
+                    <h2 class="stats__number">50+</h2>
+                    <p class="stats__title">Spot Tersembunyi</p>
+                </div>
+                <div class="stats__box">
+                    <h2 class="stats__number">4.9</h2>
+                    <p class="stats__title">Rating Rata-rata</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Packages -->
+        <section class="section" id="packages">
+            <div class="section__header">
+                <h2 class="section__title">Paket Eksklusif</h2>
+                <p class="section__subtitle">Liburan Lengkap Tanpa Repot</p>
+            </div>
+
+            <div class="packages__container container grid">
+                <div class="package__card">
+                    <div class="package__img-box">
+                        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=800&auto=format&fit=crop"
+                            alt="" class="package__img">
+                    </div>
+                    <div class="package__content">
+                        <div class="package__rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span>4.9 (120 reviews)</span>
+                        </div>
+                        <h3 class="package__title">Bali Honeymoon</h3>
+                        <p class="package__description">3 Hari 2 Malam di Villa Ubud Private Pool</p>
+                        <ul class="package__list">
+                            <li><i class="fa-solid fa-check"></i> Antar Jemput Bandara</li>
+                            <li><i class="fa-solid fa-check"></i> Romantic Dinner</li>
+                            <li><i class="fa-solid fa-check"></i> Spa Couple</li>
+                        </ul>
+                        <div class="package__price">
+                            <span class="price">IDR 5jt</span>
+                            <a href="#" class="button button--small">Pesan</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="package__card">
+                    <div class="package__img-box">
+                        <img src="https://images.unsplash.com/photo-1532253240322-146d5987f692?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="" class="package__img">
+                    </div>
+                    <div class="package__content">
+                        <div class="package__rating">
+                            <i class="fa-solid fa-star"></i>
+                            <span>5.0 (85 reviews)</span>
+                        </div>
+                        <h3 class="package__title">Nusa Penida Trip</h3>
+                        <p class="package__description">2 Hari 1 Malam Menjelajahi Pantai Barat & Timur</p>
+                        <ul class="package__list">
+                            <li><i class="fa-solid fa-check"></i> Speedboat PP</li>
+                            <li><i class="fa-solid fa-check"></i> Hotel Pinggir Pantai</li>
+                            <li><i class="fa-solid fa-check"></i> Snorkeling Manta Point</li>
+                        </ul>
+                        <div class="package__price">
+                            <span class="price">IDR 1.5jt</span>
+                            <a href="#" class="button button--small">Pesan</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="section gallery" id="gallery">
+            <div class="section__header">
+                <h2 class="section__title">Galeri Perjalanan</h2>
+                <p class="section__subtitle">Momen Tak Terlupakan Klien Kami</p>
+            </div>
+
+            <div class="gallery__container container grid">
+                <div class="gallery__item gallery__item--1">
+                    <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?q=80&w=800&auto=format&fit=crop"
+                        alt="Bali Rice Field" class="gallery__img">
+                </div>
+                <div class="gallery__item gallery__item--2">
+                    <img src="https://images.unsplash.com/photo-1598324789736-4861f89564a0?q=80&w=800&auto=format&fit=crop"
+                        alt="Bali Beach" class="gallery__img">
+                </div>
+                <div class="gallery__item gallery__item--3">
+                    <img src="https://images.unsplash.com/photo-1500213721845-709b85a28da0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Bali Villa" class="gallery__img">
+                </div>
+                <div class="gallery__item gallery__item--4">
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=800&auto=format&fit=crop"
+                        alt="Bali Culture" class="gallery__img">
+                </div>
+                <div class="gallery__item gallery__item--5">
+                    <img src="https://images.unsplash.com/photo-1728051767731-9fb82623243b?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                        alt="Bali Ceremony" class="gallery__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section testimonials" id="testimonials">
+            <div class="section__header">
+                <h2 class="section__title">Kata Mereka</h2>
+                <p class="section__subtitle">Testimoni Klien</p>
+            </div>
+
+            <div class="testimonial__container container">
+                <div class="testimonial__card">
+                    <p class="testimonial__text">
+                        "Trip ke Nusa Penida bersama LuxeBali sangat berkesan. Guide-nya ramah, fotonya bagus-bagus, dan
+                        hotelnya nyaman banget!"
+                    </p>
+                    <div class="testimonial__data">
+                        <img src="https://images.unsplash.com/photo-1532253240322-146d5987f692?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="" class="testimonial__img">
+                        <div>
+                            <h3 class="testimonial__name">Sarah Wijaya</h3>
+                            <p class="testimonial__detail">Traveler, Jakarta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog / News -->
+        <section class="section blog" id="blog">
+            <div class="section__header">
+                <h2 class="section__title">Jurnal Perjalanan</h2>
+                <p class="section__subtitle">Tips & Inspirasi Terbaru</p>
+            </div>
+
+            <div class="blog__container container grid">
+                <div class="blog__card">
+                    <div class="blog__img-box">
+                        <img src="https://images.unsplash.com/photo-1518548419970-58e3b4079ab2?q=80&w=800&auto=format&fit=crop"
+                            alt="" class="blog__img">
+                    </div>
+                    <div class="blog__content">
+                        <span class="blog__date">14 Jan 2024</span>
+                        <h3 class="blog__title">5 Beach Club Paling Hits di Canggu 2024</h3>
+                        <a href="#" class="button button--flex button--ghost-small">Baca Selengkapnya <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog__card">
+                    <div class="blog__img-box">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=800&auto=format&fit=crop"
+                            alt="" class="blog__img">
+                    </div>
+                    <div class="blog__content">
+                        <span class="blog__date">10 Jan 2024</span>
+                        <h3 class="blog__title">Melukat: Membersihkan Jiwa di Pura Tirta Empul</h3>
+                        <a href="#" class="button button--flex button--ghost-small">Baca Selengkapnya <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="blog__card">
+                    <div class="blog__img-box">
+                        <img src="https://images.unsplash.com/photo-1591867853709-12638a716d58?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            alt="" class="blog__img">
+                    </div>
+                    <div class="blog__content">
+                        <span class="blog__date">02 Jan 2024</span>
+                        <h3 class="blog__title">3 Air Terjun Rahasia di Bali Utara</h3>
+                        <a href="#" class="button button--flex button--ghost-small">Baca Selengkapnya <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section faq" id="faq">
+            <div class="section__header">
+                <h2 class="section__title">Pertanyaan Umum</h2>
+                <p class="section__subtitle">Yang Sering Ditanyakan</p>
+            </div>
+
+            <div class="faq__container container grid">
+                <div class="faq__group">
+                    <div class="faq__item">
+                        <div class="faq__header">
+                            <h3 class="faq__question">Bagaimana cara melakukan pemesanan?</h3>
+                            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+                        </div>
+                        <div class="faq__content">
+                            <p class="faq__answer">Anda bisa memilih paket yang tersedia di website kami, atau
+                                menghubungi tim konsultan kami lewat WhatsApp untuk paket custom sesuai keinginan Anda.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <div class="faq__header">
+                            <h3 class="faq__question">Apakah tiket pesawat sudah termasuk?</h3>
+                            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+                        </div>
+                        <div class="faq__content">
+                            <p class="faq__answer">Sebagian besar paket kami sudah termasuk tiket pesawat pulang-pergi
+                                kelas ekonomi atau bisnis, tergantung pilihan paket Anda. Rincian lengkap ada di
+                                deskripsi paket.</p>
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <div class="faq__header">
+                            <h3 class="faq__question">Bisakah saya membatalkan pesanan?</h3>
+                            <div class="faq__icon"><i class="fa-solid fa-plus"></i></div>
+                        </div>
+                        <div class="faq__content">
+                            <p class="faq__answer">Tentu, pembatalan bisa dilakukan dengan syarat dan ketentuan yang
+                                berlaku. Biasanya, pengembalian dana penuh tersedia hingga 30 hari sebelum
+                                keberangkatan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="section newsletter">
+            <div class="newsletter__container container">
+                <h2 class="newsletter__title">Berlangganan Newsletter</h2>
+                <p class="newsletter__description">Dapatkan penawaran eksklusif dan tips travel terbaru langsung di
+                    inbox Anda.</p>
+                <form action="" class="newsletter__form">
+                    <input type="email" placeholder="Masukkan email Anda" class="newsletter__input">
+                    <button class="button newsletter__button">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer section">
+        <div class="footer__container container grid">
+            <div class="footer__content">
+                <a href="#" class="footer__logo">LuxeBali.</a>
+                <p class="footer__description">
+                    Partner perjalanan premium Anda <br> untuk menjelajahi keindahan Pulau Dewata.
+                </p>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer__social-link"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer__social-link"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Perusahaan</h3>
+                <ul class="footer__links">
+                    <li><a href="#about" class="footer__link">Tentang Kami</a></li>
+                    <li><a href="#destinations" class="footer__link">Destinasi</a></li>
+                    <li><a href="#" class="footer__link">Karir</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Bantuan</h3>
+                <ul class="footer__links">
+                    <li><a href="#" class="footer__link">FAQ</a></li>
+                    <li><a href="#" class="footer__link">Kebijakan Privasi</a></li>
+                    <li><a href="#" class="footer__link">Syarat & Ketentuan</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__content">
+                <h3 class="footer__title">Kontak</h3>
+                <ul class="footer__links">
+                    <li><i class="fa-solid fa-phone"></i> +62 812 3456 7890</li>
+                    <li><i class="fa-solid fa-envelope"></i> hello@luxebali.com</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Denpasar, Bali</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer__info container">
+            <span class="footer__copy">&#169; 2024 LuxeBali. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
+```
